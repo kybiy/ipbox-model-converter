@@ -8,6 +8,12 @@ Aplicativo Windows com interface gráfica para transformar o CSV do IPBox no for
 > Não tem vínculo com o fabricante do IPBox.
 > Ele é compartilhado como está, sem garantia nem suporte. Faça uma cópia dos seus arquivos e confira o resultado antes de usar.
 
+## Baixar
+
+**[Baixar a versão portátil 2.0.0 para Windows 64 bits (43 MB)](https://github.com/kybiy/ipbox-model-converter/raw/downloads/IPBoxModelConverter-Portable.zip)**
+
+Não precisa instalar o app nem o Java. Extraia o ZIP inteiro em uma pasta e abra o `IPBoxModelConverter.exe`, mantendo-o junto das pastas `app` e `runtime`. O app não tem assinatura digital, então o Windows pode mostrar um aviso na primeira abertura.
+
 ## Fotos
 
 | Tema claro | Tema escuro |
